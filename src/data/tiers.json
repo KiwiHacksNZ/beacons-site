@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Starter",
+        "requirement": "1 Referral",
+        "limit": null,
+        "isFeatured": false,
+        "benefits": [
+            "Beacon role on Discord",
+            "Access to Beacons-only updates",
+            "Early KiwiHacks news"
+        ]
+    },
+    {
+        "name": "Community Builder",
+        "requirement": "3 Referrals",
+        "limit": null,
+        "isFeatured": false,
+        "benefits": [
+            "KiwiHacks stickers from past events"
+        ]
+    },
+    {
+        "name": "Recruiter",
+        "requirement": "10 Referrals",
+        "limit": "10 left!",
+        "isFeatured": false,
+        "benefits": [
+            "KiwiHacks merch from past events"
+        ]
+    },
+    {
+        "name": "Ambassador",
+        "requirement": "20 Referrals",
+        "limit": "5 left!",
+        "isFeatured": true,
+        "benefits": [
+            "Blahaj!"
+        ]
+    },
+    {
+        "name": "Nova Commander",
+        "requirement": "40+ Referrals",
+        "limit": "2 left!",
+        "isFeatured": true,
+        "benefits": [
+            "Gaming headset",
+            "Mechanical keyboard"
+        ]
+    }
+]
